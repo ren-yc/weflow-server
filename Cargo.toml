@@ -18,7 +18,7 @@ dirs = "6"
 futures-util = { version = "0.3", optional = true }
 hex = "0.4"
 keyring = { version = "3", default-features = false, features = ["windows-native", "apple-native", "linux-native"] }
-hmac = "0.12"
+hmac = "0.13"
 md-5 = "0.10"
 notify = { version = "8.2", optional = true }
 notify-debouncer-mini = { version = "0.7", optional = true }
